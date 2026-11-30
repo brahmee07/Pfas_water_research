@@ -43,18 +43,20 @@ The two raw input files are not included in the repository and must be downloade
 
 ## Repository Structure
 
-```
 project/
-├── current_work/                        # Active analysis (entry point level) ← use this
+├── new_work/                            # entry points binned by PWS (system) population
 │   ├── 01_filter_clean.ipynb
 │   ├── 02_analysis.ipynb
 │   ├── 03_scaling.ipynb
 │   └── 04_cost_risk_treatment_analysis.ipynb
-└── archive/                             # Superseded work, kept for reference only
+├── current_work/                        # entry points binned by population per entry point
+│   ├── 01_filter_clean.ipynb
+│   ├── 02_analysis.ipynb
+│   ├── 03_scaling.ipynb
+│   └── 04_cost_risk_treatment_analysis.ipynb
+└── archive/                             # superseded work, kept for reference only
     ├── (PWSID-level analysis)
     └── (old scaling method)
-```
-
 ## Running the Notebooks
 
 All notebooks must be run from inside the `current_work/` directory. Run them in order: 01 → 02 → 03 → 04.

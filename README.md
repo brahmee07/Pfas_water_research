@@ -41,6 +41,8 @@ The two raw input files are not included in the repository and must be downloade
 4. Open it in Excel and save as `SDWA_PUB_WATER_SYSTEMS.xlsx`
 5. Place it at: `current_work/SDWA_PUB_WATER_SYSTEMS.xlsx`
 
+```
+
 ## Repository Structure
 
 project/
@@ -57,6 +59,8 @@ project/
 └── archive/                             # superseded work, kept for reference only
     ├── (PWSID-level analysis)
     └── (old scaling method)
+
+```
 ## Running the Notebooks
 
 All notebooks must be run from inside the `current_work/` directory. Run them in order: 01 → 02 → 03 → 04.

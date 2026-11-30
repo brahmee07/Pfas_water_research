@@ -32,14 +32,18 @@ The two raw input files are not included in the repository and must be downloade
 1. Go to the [UCMR 5 Data Finder](https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule)
 2. Under "UCMR 5 (2023–2025) Occurrence Data", download **UCMR 5 Occurrence Data Text Files (zip)**
 3. Extract the zip — the file you need is `UCMR5_All.txt` (note: this file is too large to open in Excel)
-4. Place it so the path is: `current_work/ucmr5-occurrence-data/UCMR5_All.txt`
+4. Place it in the folder you are running:
+   - `new_work/ucmr5-occurrence-data/UCMR5_All.txt` (current analysis)
+   - `current_work/ucmr5-occurrence-data/UCMR5_All.txt` (previous version)
 
 **2. SDWIS public water systems data**
 1. Go to the [SDWA Data Downloads page](https://echo.epa.gov/tools/data-downloads/sdwa-download-summary)
 2. Download the SDWA ZIP file
 3. Extract it and locate `SDWA_PUB_WATER_SYSTEMS.csv`
 4. Open it in Excel and save as `SDWA_PUB_WATER_SYSTEMS.xlsx`
-5. Place it at: `current_work/SDWA_PUB_WATER_SYSTEMS.xlsx`
+5. Place it in the folder you are running:
+   - `new_work/SDWA_PUB_WATER_SYSTEMS.xlsx` (current analysis)
+   - `current_work/SDWA_PUB_WATER_SYSTEMS.xlsx` (previous version)
 
 ```
 
@@ -63,7 +67,7 @@ project/
 ```
 ## Running the Notebooks
 
-All notebooks must be run from inside the `current_work/` directory. Run them in order: 01 → 02 → 03 → 04.
+All notebooks must be run from inside the folder you are using (`new_work/` for the current analysis, or `current_work/` for the previous version). Run them in order: 01 → 02 → 03 → 04.
 
 ### 1. `01_filter_clean.ipynb`
 

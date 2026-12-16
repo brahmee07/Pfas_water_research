@@ -50,19 +50,12 @@ The two raw input files are not included in the repository and must be downloade
 ## Repository Structure
 
 project/
-├── new_work/                            # entry points binned by PWS (system) population
-│   ├── 01_filter_clean.ipynb
-│   ├── 02_analysis.ipynb
-│   ├── 03_scaling.ipynb
-│   └── 04_cost_risk_treatment_analysis.ipynb
-├── current_work/                        # entry points binned by population per entry point
-│   ├── 01_filter_clean.ipynb
-│   ├── 02_analysis.ipynb
-│   ├── 03_scaling.ipynb
-│   └── 04_cost_risk_treatment_analysis.ipynb
-└── archive/                             # superseded work, kept for reference only
-    ├── (PWSID-level analysis)
-    └── (old scaling method)
+├── current_work/        # ← CURRENT ANALYSIS (PWS binning, CWS + NTNCWS)
+└── archive/
+    ├── binned_by_system_PWS_population/
+    ├── population_per_ep_binning_cws/
+    ├── old_scaling_updated_dataset/
+    └── initial_data_set/
 
 ```
 ## Running the Notebooks

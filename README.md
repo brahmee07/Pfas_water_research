@@ -102,18 +102,6 @@ Output: `final_national_impact.csv` with estimated EPs requiring treatment per b
 
 Uses `ep_table.csv` and `final_national_impact.csv` to estimate national treatment costs and exposure reduction. Assumes 2 L/day water intake for exposure calculations. Maps national EP counts to annualized cost per EP from the Corona memo by population bin. Also calculates cost-effectiveness as million dollars per gram of PFAS removed.
 
-Thresholds: 4, 8, 12, 20, and 40 ng/L.
-
-Key results (`current_work/`):
-
-| Threshold | Annual cost ($M) | PFAS removed (mg/day) | Cost-effectiveness ($M per gram) |
-|---|---|---|---|
-| 4 ng/L | 2,631 | 965 | 7.47 |
-| 8 ng/L | 1,207 | 683 | 4.84 |
-| 12 ng/L | 678 | 522 | 3.56 |
-| 20 ng/L | 269 | 300 | 2.45 |
-| 40 ng/L | 96 | 86 | 3.05 |
-
 ## Output Files
 
 | File | Produced By | Contents | In Repo |
